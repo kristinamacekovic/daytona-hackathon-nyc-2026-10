@@ -15,7 +15,7 @@
     "@arizeai/openinference-instrumentation-anthropic": "^0.2.11",
     "@arizeai/openinference-semantic-conventions": "^2.14.0",
     "@base-ui/react": "^1.9.0",
-    "@daytona/sdk": "^0.224.1",
+    "@daytona/sdk": "0.234.3",
     "@elevenlabs/elevenlabs-js": "^2.73.0",
     "@google/genai": "^2.30.0",
     "@opentelemetry/api": "^1.9.1",
